@@ -1,0 +1,160 @@
+/* PassengerDetails Page */
+.pd-container { padding: 32px 24px 60px; }
+
+.pd-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.pd-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Passenger Card */
+.pd-passenger-card {
+  background: var(--card-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 16px;
+  transition: var(--transition);
+}
+.pd-passenger-card:hover {
+  border-color: rgba(26,111,255,0.2);
+}
+
+.pd-passenger-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.pd-passenger-num {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.pd-passenger-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.pd-seat-badge {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.pd-seat-badge strong { color: var(--blue-bright); }
+
+.pd-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Error states */
+.input-error { border-color: var(--danger) !important; }
+.field-error {
+  font-size: 0.75rem;
+  color: #f87171;
+  margin-top: 4px;
+}
+
+/* Submit Bar */
+.pd-submit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--card-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  flex-wrap: wrap;
+}
+.pd-total {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--muted-light);
+}
+.pd-total-value {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--white);
+}
+.pd-submit-btn {
+  padding: 14px 32px !important;
+  font-size: 0.95rem !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Sidebar */
+.pd-sidebar { position: sticky; top: 86px; }
+.pd-flight-summary {
+  background: var(--card-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+}
+.pd-summary-airline {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+.pd-summary-flight {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.pd-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 0.85rem;
+  color: var(--muted-light);
+  margin-bottom: 10px;
+  gap: 8px;
+}
+.pd-summary-row strong { color: var(--white); text-align: right; }
+.pd-summary-row-total {
+  margin-top: 8px;
+  font-weight: 600;
+}
+.pd-summary-total {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--white);
+}
+.pd-seats-list {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+@media (max-width: 900px) {
+  .pd-layout { grid-template-columns: 1fr; }
+  .pd-sidebar { position: static; }
+}
+@media (max-width: 600px) {
+  .pd-form-grid { grid-template-columns: 1fr; }
+  .pd-submit { flex-direction: column; align-items: stretch; }
+  .pd-submit-btn { justify-content: center; }
+}

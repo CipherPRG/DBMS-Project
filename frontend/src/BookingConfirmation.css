@@ -1,0 +1,253 @@
+/* BookingConfirmation Page */
+.conf-container { padding: 32px 24px 60px; max-width: 900px; }
+
+/* Success Banner */
+.conf-success-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: rgba(34,197,94,0.08);
+  border: 1px solid rgba(34,197,94,0.2);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 32px;
+  animation: confSuccess 0.5s ease;
+}
+@keyframes confSuccess {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.conf-check {
+  width: 52px;
+  height: 52px;
+  background: rgba(34,197,94,0.15);
+  border: 2px solid rgba(34,197,94,0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: #4ade80;
+  flex-shrink: 0;
+}
+.conf-success-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #4ade80;
+}
+.conf-success-sub {
+  font-size: 0.88rem;
+  color: var(--muted-light);
+  margin-top: 4px;
+}
+
+/* Boarding Pass */
+.boarding-pass {
+  display: flex;
+  background: linear-gradient(135deg, #0d1c3f 0%, #152653 100%);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-lg);
+}
+
+/* Left panel */
+.bp-left {
+  flex: 1;
+  padding: 32px;
+}
+
+.bp-airline-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+.bp-airline-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.bp-airline-name {
+  font-weight: 700;
+  font-size: 1rem;
+}
+.bp-flight-num { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+.bp-status { margin-left: auto; }
+
+/* Route */
+.bp-route-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.bp-city-block { text-align: center; }
+.bp-city-right { text-align: center; }
+.bp-city {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+.bp-time { font-size: 0.9rem; color: var(--muted); margin-top: 6px; }
+
+.bp-route-line {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.bp-rl-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--muted);
+  flex-shrink: 0;
+}
+.bp-rl-track {
+  flex: 1; height: 1px;
+  background: var(--border-mid);
+}
+.bp-rl-plane { color: var(--blue-bright); font-size: 1.1rem; }
+
+/* Meta */
+.bp-meta-row {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.bp-meta-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.bp-meta-value {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* Perforated divider */
+.bp-perforated {
+  width: 24px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: transparent;
+  border-left: 2px dashed rgba(255,255,255,0.12);
+}
+.bp-perf-circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--navy);
+  position: absolute;
+  left: -10px;
+}
+.bp-perf-top { top: -10px; }
+.bp-perf-bottom { bottom: -10px; }
+
+/* Stub */
+.bp-stub {
+  width: 140px;
+  flex-shrink: 0;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,0.02);
+}
+.bp-stub-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+.bp-stub-id {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.bp-stub-barcode {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  padding: 8px 4px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 4px;
+  width: 100%;
+  justify-content: center;
+}
+.barcode-bar {
+  width: 3px;
+  background: rgba(255,255,255,0.4);
+  border-radius: 1px;
+}
+.bp-stub-status {
+  font-size: 0.7rem;
+  color: #4ade80;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* Actions */
+.conf-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+/* Info Cards */
+.conf-info-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.conf-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px;
+  background: var(--card-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.conf-info-icon { font-size: 1.3rem; flex-shrink: 0; }
+.conf-info-title { font-weight: 600; font-size: 0.88rem; margin-bottom: 4px; }
+.conf-info-text { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+@media print {
+  .conf-success-banner,
+  .conf-actions,
+  .conf-info-cards,
+  .navbar,
+  .footer { display: none !important; }
+  .boarding-pass { box-shadow: none; }
+  body { background: white !important; color: black !important; }
+}
+
+@media (max-width: 700px) {
+  .boarding-pass { flex-direction: column; }
+  .bp-perforated { width: 100%; height: 24px; flex-direction: row; border-left: none; border-top: 2px dashed rgba(255,255,255,0.12); }
+  .bp-stub { width: 100%; flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .conf-info-cards { grid-template-columns: 1fr; }
+  .bp-city { font-size: 1.5rem; }
+}
